@@ -1,0 +1,11 @@
+.venv/
+.venv-piper/
+modelos/
+voces/
+cache_tts/
+__pycache__/
+*.pyc
+*.wav
+*.db
+*.sqlite3
+.env

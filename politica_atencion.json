@@ -1,0 +1,39 @@
+{
+  "zona_horaria": "America/Mexico_City",
+  "informacion_disponible_24_7": true,
+  "fuente_horario": "https://portal.difhuixquilucan.gob.mx/contacto",
+  "recepcion": {
+    "transferencias_habilitadas": false,
+    "extension": null,
+    "tiempo_de_espera_segundos": 20,
+    "horario_confirmado": true,
+    "horario_semanal": {
+      "lunes": [
+        "09:00",
+        "17:00"
+      ],
+      "martes": [
+        "09:00",
+        "17:00"
+      ],
+      "miercoles": [
+        "09:00",
+        "17:00"
+      ],
+      "jueves": [
+        "09:00",
+        "17:00"
+      ],
+      "viernes": [
+        "09:00",
+        "15:00"
+      ],
+      "sabado": null,
+      "domingo": null
+    }
+  },
+  "calendario": {
+    "confirmado_por_dif": false,
+    "fechas_de_cierre": {}
+  }
+}

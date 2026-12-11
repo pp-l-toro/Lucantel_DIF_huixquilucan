@@ -1,0 +1,36 @@
+{
+  "psicologia": {
+    "nombre": "Atención psicológica",
+    "contacto": "El teléfono de atención psicológica es 55 1667 5078.",
+    "fuente": "https://difhuixquilucan.gob.mx/wp-content/uploads/2026/04/26-CONSULTA-PSICOLOGICA.pdf",
+    "horarios": "Psicología atiende de lunes a jueves, de nueve de la mañana a cinco de la tarde. Los viernes, de nueve de la mañana a dos de la tarde.",
+    "requisitos": "Para una persona adulta, una copia de su identificación oficial con fotografía. Para menores de edad, la identificación del tutor y una copia de la CURP del menor. También hay una cuota de recuperación.",
+    "ubicacion": "La Dirección de Atención Psicológica está en carretera Huixquilucan a San Ramón, número sesenta y seis, San Juan Bautista."
+  },
+  "juridico": {
+    "nombre": "Dirección Jurídica",
+    "contacto": "El teléfono publicado para la Dirección Jurídica es 55 5949 3866.",
+    "fuente": "https://portal.difhuixquilucan.gob.mx/directorio"
+  },
+  "cris": {
+    "nombre": "CRIS",
+    "contacto": "Los teléfonos del CRIS son 55 8284 2401 y 55 8284 2341.",
+    "horarios": "El CRIS atiende de lunes a jueves, de nueve de la mañana a cinco de la tarde. Los viernes, de nueve de la mañana a tres de la tarde.",
+    "ubicacion": "El CRIS está en carretera Huixquilucan a San Ramón, número 66, San Juan Bautista, Huixquilucan.",
+    "fuente": "https://portal.difhuixquilucan.gob.mx/cris"
+  },
+  "uris": {
+    "nombre": "URIS",
+    "contacto": "El teléfono de la URIS es 55 2127 9211.",
+    "horarios": "La URIS atiende de lunes a jueves, de nueve de la mañana a cinco de la tarde. Los viernes, de nueve de la mañana a tres de la tarde.",
+    "ubicacion": "La URIS está en avenida San Fernando, sin número, colonia San Fernando, Huixquilucan.",
+    "fuente": "https://portal.difhuixquilucan.gob.mx/uris"
+  },
+  "general": {
+    "nombre": "oficinas centrales del DIF",
+    "horarios": "El horario general del DIF es de lunes a jueves, de nueve de la mañana a cinco de la tarde, y los viernes de nueve de la mañana a tres de la tarde. Algunos servicios tienen horarios propios.",
+    "contacto": "El teléfono del conmutador del DIF es 55 8284 1740.",
+    "ubicacion": "Las oficinas centrales del DIF están en carretera Huixquilucan a San Ramón, número sesenta y seis, San Juan Bautista.",
+    "fuente": "https://portal.difhuixquilucan.gob.mx/contacto"
+  }
+}
